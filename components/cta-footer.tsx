@@ -38,7 +38,7 @@ export function CTAFooter() {
         {/* Footer Content */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 border-t border-gray-800 pt-16">
           <div className="md:col-span-2">
-            <h3 className="font-heading text-2xl font-bold mb-4">JeffWorldwide_</h3>
+            <h3 className="font-heading text-2xl font-bold mb-4">D2DEALS</h3>
             <p className="text-gray-400 mb-6 max-w-md">
               The world's most exclusive automotive collection, curated for discerning collectors and automotive
               enthusiasts who accept nothing but perfection.
@@ -89,22 +89,22 @@ export function CTAFooter() {
             <ul className="space-y-3 text-gray-400">
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4" />
-                <span>+233 (8147) 319-668</span>
+                <span>+233 (503) 0340-65</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4" />
-                <span>jeffworldwide@gmail.com</span>
+                <span>D2DEALS@outlook.com</span>
               </li>
               <li className="flex items-center gap-3">
                 <MapPin className="w-4 h-4" />
-                <span>Lagos Nigeria</span>
+                <span>Accra Ghana</span>
               </li>
             </ul>
           </div>
         </div>
 
         <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500">
-          <p>&copy; 2024 JeffWorldwide_. All rights reserved. | Privacy Policy | Terms of Service</p>
+          <p>&copy; 2025 D2DEALS. All rights reserved. | Privacy Policy | Terms of Service</p>
         </div>
       </div>
     </footer>

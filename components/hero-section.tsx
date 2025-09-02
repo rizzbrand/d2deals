@@ -43,11 +43,11 @@ export function HeroSection() {
         </div>
 
         <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl lg:text-8xl font-bold mb-3 md:mb-4 text-foreground animate-fade-in tracking-wider leading-tight">
-          JeffWorldwide
+          D2DEALS
         </h1>
 
         <p className="text-lg sm:text-xl md:text-2xl lg:text-3xl mb-4 md:mb-6 text-primary font-bold animate-fade-in-delay tracking-widest">
-          THE BEST OR NOTHING
+         VIRTUAL CAR DEALER
         </p>
 
         <p className="text-sm sm:text-base md:text-lg lg:text-xl mb-6 md:mb-8 text-muted-foreground max-w-3xl mx-auto leading-relaxed animate-slide-in-left px-2">

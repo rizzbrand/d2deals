@@ -9,9 +9,9 @@ import { Button } from "@/components/ui/button"
 import { Crown, Users, Award, Globe, Star, TrendingUp, Shield, Heart } from "lucide-react"
 
 export const metadata = {
-  title: "About JeffWorldwide - Luxury Car Dealership",
+  title: "About D2DEALS - Luxury Car Dealership",
   description:
-    "Discover the story behind JeffWorldwide, the premier destination for exotic cars and luxury automotive experiences.",
+    "Discover the story behind D2DEALS, the premier destination for exotic cars and luxury automotive experiences.",
 }
 
 export default function AboutPage() {
@@ -49,9 +49,9 @@ export default function AboutPage() {
 
   const team = [
     {
-      name: "Jeff Williams",
+      name: "D2DEAL",
       role: "Founder & CEO",
-      image: "/jeff-williams-ceo.png",
+      image: "/d2d.jpg",
       bio: "Visionary leader with 20+ years in luxury automotive, building relationships with the world's most influential personalities.",
     },
     {
@@ -87,7 +87,7 @@ export default function AboutPage() {
           </ParallaxSection>
           <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <ScrollReveal>
-              <h1 className="font-heading text-5xl md:text-6xl font-bold text-foreground mb-6">About JeffWorldwide</h1>
+              <h1 className="font-heading text-5xl md:text-6xl font-bold text-foreground mb-6">About D2DEALS</h1>
             </ScrollReveal>
             <ScrollReveal delay={200}>
               <p className="text-xl md:text-2xl text-primary font-medium mb-8">Where Luxury Meets Excellence</p>
@@ -131,18 +131,16 @@ export default function AboutPage() {
                   <h2 className="font-heading text-4xl font-bold text-foreground mb-6">Our Story</h2>
                   <div className="space-y-4 text-muted-foreground leading-relaxed">
                     <p>
-                      JeffWorldwide began with a simple vision: to create the world's most exclusive luxury car
-                      dealership, where extraordinary vehicles meet extraordinary service. Founded by Jeff Williams in
-                      2009, our journey started with a passion for automotive excellence and a commitment to serving the
-                      most discerning clientele.
+                      D2DEAL began with a simple vision: to create the world's most exclusive luxury car
+                      dealership, where extraordinary vehicles meet extraordinary service. 
                     </p>
-                    <p>
+                    {/* <p>
                       What started as a boutique dealership in Beverly Hills has evolved into a global network, serving
                       celebrities, influencers, and luxury enthusiasts across 25 countries. Our reputation is built on
                       trust, exclusivity, and an unwavering dedication to perfection.
-                    </p>
+                    </p> */}
                     <p>
-                      Today, JeffWorldwide represents more than just luxury cars – we're curators of dreams, architects
+                      Today,  D2DEALS represents more than just luxury cars – we're curators of dreams, architects
                       of experiences, and guardians of automotive artistry. Every vehicle in our collection tells a
                       story, and every client becomes part of our exclusive family.
                     </p>
@@ -156,19 +154,20 @@ export default function AboutPage() {
               </ScrollReveal>
               <ScrollReveal direction="right">
                 <div className="relative">
-                  <Card className="glass overflow-hidden transition-luxury hover-lift">
-                    <Image
-                      src="/jeff-williams-founder.png"
-                      alt="Jeff Williams - Founder of JeffWorldwide_"
-                      width={600}
-                      height={400}
-                      className="w-full h-96 object-cover"
-                    />
-                    <div className="absolute bottom-4 left-4 glass-gold px-4 py-2 rounded-lg">
-                      <p className="font-heading font-semibold text-foreground">Jeff Williams</p>
-                      <p className="text-sm text-muted-foreground">Founder & Visionary</p>
-                    </div>
-                  </Card>
+                <Card className="glass overflow-hidden transition-luxury hover-lift">
+  <Image
+    src="/d2d.jpg"
+    alt="D2DEALS"
+    width={600}
+    height={400}
+    className="w-full h-96 object-cover"
+  />
+  <div className="absolute bottom-4 left-4 glass-gold px-4 py-2 rounded-lg">
+    <p className="font-heading font-semibold text-foreground"></p>
+    <p className="text-sm text-muted-foreground">Founder & Visionary</p>
+  </div>
+</Card>
+
                 </div>
               </ScrollReveal>
             </div>
@@ -182,7 +181,7 @@ export default function AboutPage() {
               <div className="text-center mb-12">
                 <h2 className="font-heading text-4xl font-bold text-foreground mb-4">Our Values</h2>
                 <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-                  The principles that guide everything we do at JeffWorldwide
+                  The principles that guide everything we do at D2DEALS
                 </p>
               </div>
             </ScrollReveal>
@@ -202,7 +201,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Team Section */}
+        {/* Team Section
         <section className="py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <ScrollReveal>
@@ -238,10 +237,10 @@ export default function AboutPage() {
               ))}
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* Showroom Gallery */}
-        <section className="py-16 bg-gradient-to-r from-background via-background to-background">
+        {/* <section className="py-16 bg-gradient-to-r from-background via-background to-background">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <ScrollReveal>
               <div className="text-center mb-12">
@@ -283,7 +282,7 @@ export default function AboutPage() {
               ))}
             </div>
           </div>
-        </section>
+        </section> */}
       </div>
     </main>
   )

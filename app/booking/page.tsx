@@ -2,8 +2,8 @@ import { Navigation } from "@/components/navigation"
 import { BookingForm } from "@/components/booking-form"
 
 export const metadata = {
-  title: "Book Your Experience - JeffWorldwide_",
-  description: "Schedule a test drive, virtual consultation, or private showroom visit with JeffWorldwide_.",
+  title: "Book Your Experience - D2DEALS",
+  description: "Schedule a test drive, virtual consultation, or private showroom visit with D2DEALS_.",
 }
 
 export default function BookingPage() {

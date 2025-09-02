@@ -49,7 +49,7 @@ export function LoadingScreen() {
           <CarOutlineLogo />
           <div className="absolute inset-0 w-16 h-16 border-2 border-primary/30 rounded-full animate-spin mx-auto" />
         </div>
-        <h1 className="font-heading text-3xl font-bold text-foreground mb-4 animate-fade-in">JeffWorldwide_</h1>
+        <h1 className="font-heading text-3xl font-bold text-foreground mb-4 animate-fade-in">D2DEALS</h1>
         <p className="text-muted-foreground mb-8 animate-fade-in-delay">THE BEST OR NOTHING</p>
 
         {/* Progress Bar */}

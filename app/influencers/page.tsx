@@ -24,7 +24,7 @@ export default function InfluencersPage() {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <h1 className="font-heading text-4xl md:text-6xl font-bold text-foreground mb-6">Clientele Spotlight</h1>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              Discover the celebrities, influencers, and industry leaders who trust JeffWorldwide for their luxury
+              Discover the celebrities, influencers, and industry leaders who trust D2DEALS for their luxury
               automotive needs. Join an exclusive community that demands excellence.
             </p>
           </div>

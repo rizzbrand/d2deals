@@ -2,7 +2,7 @@ import { Navigation } from "@/components/navigation"
 import { CarGrid } from "@/components/car-grid"
 
 export const metadata = {
-  title: "Luxury Car Inventory - JeffWorldwide_",
+  title: "Luxury Car Inventory - D2DEALS",
   description: "Browse our exclusive collection of exotic and luxury cars for influencers and celebrities.",
 }
 

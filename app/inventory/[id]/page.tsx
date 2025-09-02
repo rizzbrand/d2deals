@@ -28,13 +28,13 @@ export async function generateMetadata({ params }: CarDetailPageProps) {
 
   if (!car) {
     return {
-      title: "Car Not Found - JeffWorldwide_",
+      title: "Car Not Found - D2DEALS",
     }
   }
 
   return {
-    title: `${car.make} ${car.model} ${car.year} - JeffWorldwide_`,
-    description: `Luxury ${car.make} ${car.model} available at JeffWorldwide_. ${car.specs.horsepower} HP, ${car.specs.acceleration}. Contact us for exclusive pricing.`,
+    title: `${car.make} ${car.model} ${car.year} - D2DEALS`,
+    description: `Luxury ${car.make} ${car.model} available at D2DEALS. ${car.specs.horsepower} HP, ${car.specs.acceleration}. Contact us for exclusive pricing.`,
   }
 }
 

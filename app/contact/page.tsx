@@ -35,32 +35,32 @@ export default function ContactPage() {
 
   const locations = [
     {
-      name: " Flagship",
-      address: " 1 Sands Ave, Ifako-Ijaiye, Agege 101232, Lagos, Nigeria",
-      phone: "234 (814) 7319-668",
-      email: "jeffworldwide45@gmail.com",
+      name: " Kumasi Flagship",
+      address: " Kumasi Ghana",
+      phone: "050 (3034) - 065",
+      email: "D2DEALS@outlook.com",
       hours: "Mon-Sat: 9AM-8PM, Sun: 11AM-6PM",
     },
     {
-      name: "Mainland showroom",
-      address: "Lagos Nigeria",
-      phone: "234 (814) 7319-668",
-      email: "jeffworldwide45@gmail.com",
+      name: "Physical showroom",
+      address: "Accra Ghana",
+      phone: "050 (3034) - 065",
+      email: "D2DEALS@outlook.com",
       hours: "Mon-Sat: 10AM-9PM, Sun: 12PM-7PM",
     },
     {
       name: "New location",
       address: "Coming soon",
-      phone: "234 (814) 7319-668",
-      email: "jeffworldwide@gmail.com",
+      phone:  "050 (3034) - 065",
+      email: "D2DEALS@outlook.com",
       hours: "Sun-Thu: 10AM-10PM, Fri-Sat: 10AM-11PM",
     },
   ]
 
   const socialLinks = [
-    { icon: Instagram, label: "Instagram", handle: "@jeffworldwide_", followers: "286k" },
+    { icon: Instagram, label: "Instagram", handle: "@d2deals_", followers: "24.1k" },
     // { icon: Youtube, label: "YouTube", handle: "JeffWorldwide", followers: "850K" },
-    { icon: MessageSquare, label: "TikTok", handle: "@jeffworldwide_", followers: "27.5k" },
+    { icon: MessageSquare, label: "TikTok", handle: "@d2deal_", followers: "10.2k" },
   ]
 
   return (
@@ -200,14 +200,14 @@ export default function ContactPage() {
                     <Phone className="w-5 h-5 text-primary" />
                     <div>
                       <p className="font-medium text-foreground">Call Us</p>
-                      <p className="text-sm text-muted-foreground">+234 (814) 7319-668</p>
+                      <p className="text-sm text-muted-foreground">050 (3034) - 065</p>
                     </div>
                   </div>
                   <div className="flex items-center gap-3">
                     <Mail className="w-5 h-5 text-primary" />
                     <div>
                       <p className="font-medium text-foreground">Email Us</p>
-                      <p className="text-sm text-muted-foreground">jeffworldwide@gmail.com</p>
+                      <p className="text-sm text-muted-foreground">d2deals@outlook.com</p>
                     </div>
                   </div>
                   <div className="flex items-center gap-3">

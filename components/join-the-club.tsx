@@ -30,21 +30,21 @@ export function JoinTheClub() {
           <Card className="glass-gold">
             <CardContent className="p-6 text-center">
               <Users className="w-8 h-8 text-primary mx-auto mb-3" />
-              <h3 className="font-heading text-2xl font-bold text-foreground mb-1">500+</h3>
+              <h3 className="font-heading text-2xl font-bold text-foreground mb-1">50+</h3>
               <p className="text-muted-foreground">Elite Members</p>
             </CardContent>
           </Card>
           <Card className="glass-gold">
             <CardContent className="p-6 text-center">
               <Star className="w-8 h-8 text-primary mx-auto mb-3" />
-              <h3 className="font-heading text-2xl font-bold text-foreground mb-1">50M+</h3>
+              <h3 className="font-heading text-2xl font-bold text-foreground mb-1">5M+</h3>
               <p className="text-muted-foreground">Combined Followers</p>
             </CardContent>
           </Card>
           <Card className="glass-gold">
             <CardContent className="p-6 text-center">
               <Crown className="w-8 h-8 text-primary mx-auto mb-3" />
-              <h3 className="font-heading text-2xl font-bold text-foreground mb-1">$2B+</h3>
+              <h3 className="font-heading text-2xl font-bold text-foreground mb-1">$10M+</h3>
               <p className="text-muted-foreground">Cars Delivered</p>
             </CardContent>
           </Card>
@@ -65,7 +65,7 @@ export function JoinTheClub() {
               </Button>
             </div>
             <p className="text-xs text-muted-foreground mt-4">
-              By joining, you agree to receive exclusive updates and offers from JeffWorldwide_.
+              By joining, you agree to receive exclusive updates and offers from D2DEALS.
             </p>
           </CardContent>
         </Card>

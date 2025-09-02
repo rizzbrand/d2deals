@@ -17,7 +17,7 @@ const dmSans = DM_Sans({
 })
 
 export const metadata: Metadata = {
-  title: "JeffWorldwide - Where Luxury Meets the Road",
+  title: "D2DEALS - Virtual car Dealer",
   description:
     "Premium exotic car dealership for influencers and celebrities. Discover luxury vehicles that define status and performance.",
   generator: "v0.app",

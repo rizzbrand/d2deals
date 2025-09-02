@@ -28,7 +28,7 @@ export function Navigation() {
             className="flex items-center font-heading text-2xl font-bold text-primary transition-luxury hover-glow"
           >
             <MercedesStarLogo />
-            JeffWorldwide
+       D2DEALS
           </Link>
 
           {/* Desktop Navigation */}
